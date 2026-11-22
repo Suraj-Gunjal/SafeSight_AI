@@ -1,0 +1,66 @@
+
+# =========================
+# Gradle
+# =========================
+.gradle/
+**/build/
+
+# =========================
+# Android Studio / IntelliJ
+# =========================
+.idea/
+*.iml
+out/
+
+# =========================
+# Local configuration
+# =========================
+local.properties
+
+# =========================
+# Android build outputs
+# =========================
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# =========================
+# Signing keys and credentials
+# =========================
+*.jks
+*.keystore
+keystore.properties
+
+# =========================
+# Logs and temporary files
+# =========================
+*.log
+*.tmp
+*.swp
+*~
+
+# =========================
+# OS generated files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Kotlin
+# =========================
+.kotlin/
+
+# =========================
+# Native build
+# =========================
+.externalNativeBuild/
+.cxx/
+
+# =========================
+# Environment files
+# =========================
+.env
+.env.*
+!.env.example

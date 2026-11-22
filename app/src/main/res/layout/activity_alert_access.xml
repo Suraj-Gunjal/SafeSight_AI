@@ -1,0 +1,14 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#101418"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ALERT ACCESS" android:textColor="#FFFFFF" android:textSize="24sp" android:textStyle="bold" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Share this private local-Wi-Fi link. A device is added after it opens the link and chooses a name." android:textColor="#AAB3BE" android:textSize="15sp" />
+    <TextView android:id="@+id/alertUrlText" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:textColor="#34D67B" android:textIsSelectable="true" android:textSize="16sp" />
+    <Button android:id="@+id/copyAccessButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="COPY ACCESS LINK" />
+    <Button android:id="@+id/resetAccessButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="RESET ACCESS KEY" />
+    <TextView android:id="@+id/connectedDevicesText" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:textColor="#FFFFFF" android:textSize="16sp" />
+</LinearLayout>

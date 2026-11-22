@@ -1,0 +1,124 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#101418"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SafeSight AI"
+        android:textColor="#FFFFFF"
+        android:textSize="26sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="LIVE MONITORING"
+        android:textColor="#8E99A4"
+        android:textSize="12sp"
+        android:textStyle="bold" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="20dp"
+        android:layout_weight="1"
+        android:background="#000000">
+
+        <androidx.camera.view.PreviewView
+            android:id="@+id/previewView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <com.safesight.ai.DetectionOverlay
+            android:id="@+id/detectionOverlay"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/zoneInstructionText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="Select a zone, then drag on the camera to draw or replace it."
+        android:textColor="#8E99A4"
+        android:textSize="12sp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:orientation="horizontal">
+
+        <Button android:id="@+id/safeButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="SAFE" android:textSize="10sp" />
+        <Button android:id="@+id/warningButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="WARNING" android:textSize="10sp" />
+        <Button android:id="@+id/restrictedButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="RESTRICTED" android:textSize="9sp" />
+        <Button android:id="@+id/hazardButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="HAZARD" android:textSize="10sp" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="AI: STARTING"
+        android:textColor="#00E676"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/metricsText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="Objects: 0   FPS: 0"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/riskText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Risk: LOW (0)"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/inferenceText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:text="Inference: IDLE · 2 FPS"
+        android:textColor="#8E99A4"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/performanceText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:text="Latency: 0 ms · Skipped: 0"
+        android:textColor="#8E99A4"
+        android:textSize="12sp" />
+
+    <Button
+        android:id="@+id/eventHistoryButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="EVENT HISTORY"
+        android:textSize="11sp" />
+
+    <Button
+        android:id="@+id/alertAccessButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ALERT ACCESS"
+        android:textSize="11sp" />
+</LinearLayout>
